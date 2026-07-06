@@ -1,4 +1,4 @@
-# 
+# Top CCleaner fluxo de trabalho para Mac OS | Ultimato CCleaner fluxo de trabalho para PC Windows. Com conversao de formatos e exportacao de dados — otimizado para máximo desempenho em cada plataforma.
 
 
 
